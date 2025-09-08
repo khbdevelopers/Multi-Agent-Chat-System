@@ -1,0 +1,35 @@
+{
+  "session_id": "afe3d587-afe1-42c2-9cf3-edc9849c203d",
+  "user_query": "What did we discuss about neural network earlier?",
+  "decomposition": [
+    "memory_lookup"
+  ],
+  "agents": [],
+  "memory_reads": [
+    {
+      "query": "neural networks",
+      "result": {
+        "id": 7,
+        "topic": "neural networks",
+        "summary": "Feedforward (FNN), Convolutional (CNN), Recurrent (RNN), Transformer",
+        "full_text": "Feedforward (FNN), Convolutional (CNN), Recurrent (RNN), Transformer",
+        "source": "coordinator",
+        "agent": "Coordinator",
+        "confidence": 0.6,
+        "provenance": {
+          "tasks": [
+            "research"
+          ],
+          "timestamp": 1757317670.735554
+        },
+        "ts": 1757317670.7355645
+      }
+    }
+  ],
+  "memory_writes": [],
+  "final_answer": "Feedforward (FNN), Convolutional (CNN), Recurrent (RNN), Transformer",
+  "final_confidence": 0.6,
+  "start_ts": 1757317725.702189,
+  "end_ts": 1757317725.7229934,
+  "duration_ms": 20
+}

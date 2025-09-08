@@ -1,0 +1,3 @@
+User: Research transformer architectures, analyze their computational efficiency, and summarize key trade-offs.
+System: Research: ['BERT', 'GPT', 'Vision Transformer']
+Analysis: Compared items: ['BERT', 'GPT', 'Vision Transformer']

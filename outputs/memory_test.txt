@@ -1,0 +1,2 @@
+User: What did we discuss about neural networks earlier?
+System: ['CNN', 'RNN', 'Transformer']

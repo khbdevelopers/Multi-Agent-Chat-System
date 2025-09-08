@@ -1,0 +1,2 @@
+User: What are the main types of neural networks?
+System: ['CNN', 'RNN', 'Transformer']
