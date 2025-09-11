@@ -21,18 +21,19 @@ This project implements a minimal multi-agent chat system with a Coordinator (Ma
 - `outputs/`: Sample scenario logs
 
 ## How to Run
+### Install requirements
 
-### 1. Run CLI
+### Run via CLI
 ```bash
 python main.py
 ```
 
-### 2. Run HTTP Server
+### 3Run via HTTP Server
 ```bash
 uvicorn server:app --reload
 ```
 
-### 3. Run via Docker
+### Run via Docker
 ```bash
 docker-compose up --build
 ```
